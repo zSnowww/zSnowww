@@ -41,19 +41,6 @@ Cofundador de <a href="https://github.com/XML-Solutions">XML Studio</a>.</p>
 </tr>
 </table>
 
-## `$ fastfetch` · 環境
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,rust,tauri,ts,react,postgres,redis,docker,linux&perline=10" width="520" alt="Python, FastAPI, Rust, Tauri, TypeScript, React, PostgreSQL, Redis, Docker y Linux">
-</p>
-
-<details>
-<summary>Mi entorno de desarrollo · Arch Linux / Hyprland</summary>
-
-<img src="assets/whoami-ryoku.svg" width="720" alt="Entorno de desarrollo de Manu">
-
-</details>
-
 ## `$ gh status` &middot; 開発統計
 
 <p align="center">
@@ -71,5 +58,12 @@ Cofundador de <a href="https://github.com/XML-Solutions">XML Studio</a>.</p>
   <a href="https://open.spotify.com/user/3133numsfqecr66umbasds6bzviq"><img src="https://fluxstats-beta.vercel.app/api/spotify/top-tracks?range=short&count=6&theme=ryoku&accent_color=e2342a" width="49%" alt="My top tracks on Spotify in the last 4 weeks"></a>
   <a href="https://open.spotify.com/playlist/0WbVza5sgx4Xk7Mx6vAL09"><img src="https://fluxstats-beta.vercel.app/api/spotify/playlist?id=0WbVza5sgx4Xk7Mx6vAL09&theme=ryoku&accent_color=e2342a" width="49%" alt="Los mejores en esto. — Spotify playlist, recently added"></a>
 </p>
+
+<details>
+<summary><code>$ fastfetch</code> · Arch Linux / Hyprland</summary>
+
+<img src="assets/whoami-ryoku.svg" width="720" alt="Entorno de desarrollo de Manu">
+
+</details>
 
 <p align="center"><sub>Tarjetas hechas con <a href="https://github.com/zSnowww/FluxStats">FluxStats</a> · zSnow</sub></p>
