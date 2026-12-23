@@ -18,7 +18,7 @@ Cofundador de <a href="https://github.com/XML-Solutions">XML Studio</a>.</p>
 <tr>
 <td width="50%" valign="top">
 <strong><a href="https://github.com/zSnowww/FluxStats">FluxStats</a></strong>
-<p>Genera las tarjetas de GitHub y Spotify que ves en este perfil.</p>
+<p>Genera las tarjetas de GitHub y Spotify que ves en este perfil. <a href="https://github.com/zSnowww/FluxStats/issues/36">Haz tu primera contribución a FluxStats</a>.</p>
 <code>Hono</code> <code>Bun</code> <code>SVG</code>
 </td>
 <td width="50%" valign="top">
