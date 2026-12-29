@@ -8,7 +8,6 @@ Cofundador de <a href="https://github.com/XML-Solutions">XML Studio</a>.</p>
 
 <a href="https://xmls.app"><img src="https://fluxstats-beta.vercel.app/api/decor/badge?icon=globe&label=Studio&value=xmls.app&theme=ryoku&accent_color=e2342a" alt="XML Studio: xmls.app"></a>&nbsp;
 <a href="https://t.me/zsnow_7"><img src="https://fluxstats-beta.vercel.app/api/decor/badge?icon=telegram&label=Telegram&value=@zsnow_7&theme=ryoku&accent_color=e2342a" alt="Telegram: @zsnow_7"></a>&nbsp;
-<a href="https://instagram.com/veraaab_"><img src="https://fluxstats-beta.vercel.app/api/decor/badge?icon=instagram&label=Instagram&value=@veraaab_&theme=ryoku&accent_color=e2342a" alt="Instagram: @veraaab_"></a>
 
 </div>
 
